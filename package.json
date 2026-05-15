@@ -1,0 +1,30 @@
+{
+  "name": "geminicli-google-search",
+  "version": "1.0.0",
+  "description": "MCP server wrapping gemini-cli for Google Search results",
+  "type": "module",
+  "bin": "./build/index.js",
+  "main": "./build/index.js",
+  "scripts": {
+    "build": "tsc",
+    "prepare": "npm run build",
+    "start": "node build/index.js"
+  },
+  "keywords": [
+    "mcp",
+    "gemini",
+    "google-search"
+  ],
+  "author": "ox2842fc",
+  "license": "ISC",
+  "files": [
+    "build"
+  ],
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^5.7.0"
+  }
+}
